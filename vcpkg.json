@@ -1,0 +1,9 @@
+
+{
+    "name": "drone-sim",
+    "version": "0.1.0",
+    "builtin-baseline": "a1a481ffa1643ace9c52b416a862a10537467ea1",
+    "dependencies": [
+        "glm"
+    ]
+}

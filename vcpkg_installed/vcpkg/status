@@ -1,0 +1,23 @@
+Package: vcpkg-cmake-config
+Version: 2026-07-21
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 41485abe339954d0035e2817749e2c78e5c010a76b8ef38bf0c6c7f00d3c4bb2
+Status: install ok installed
+
+Package: vcpkg-cmake
+Version: 2026-12-15
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 75f8042a5aae985fc315bcb492a418612544a1572ee3ca4d5164fc9d94066431
+Status: install ok installed
+
+Package: glm
+Version: 1.0.3
+Depends: vcpkg-cmake, vcpkg-cmake-config
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 6e34022f385d91d5a9117403980c02f6cba0d6c023777af0f3af25e7aae83eca
+Description: OpenGL Mathematics (GLM)
+Status: install ok installed
+
