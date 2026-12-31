@@ -1,5 +1,5 @@
 #pragma once
-
+#include<glm/gtc/quaternion.hpp>
 #include <glm/glm.hpp>
 
 class RigidBody{
@@ -35,6 +35,12 @@ private:
     glm::dvec3 velocity{0.0};
     glm::dvec3 acceleration{0.0};
     glm::dvec3 persistentForce{0.0};
-
     glm::dvec3 accumulatedForce{0.0};
+    glm::dquat orientation {1.0, 0.0, 0.0, 0.0};
+    glm::dvec3 angularVelocity {0.0};
+    glm::dvec3 angularAcceleration {0.0};
+    glm::dmat3 inertiaTensor {0.0};
+    glm::dmat3 inverseInertiaTensor {0.0};
+
+    
 };
